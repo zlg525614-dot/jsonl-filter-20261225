@@ -39,3 +39,5 @@ for(let i=0;i<=data.length;i++){
 }
 fs.mkdirSync(process.env.MAKEFUN_OUTPUT_DIR||'/output',{recursive:true});
 fs.writeFileSync((process.env.MAKEFUN_OUTPUT_DIR||'/output')+'/'+inp.replace(/\.in$/,'.out'),Buffer.concat(out));
+
+// rev2
